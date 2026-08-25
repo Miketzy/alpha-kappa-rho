@@ -28,7 +28,7 @@ export default function Officers() {
 
   return (
     <div>
-      <PageHeader title="Officers & Council" subtitle="Elected leadership of the Davao Ground Council" />
+      <PageHeader title="Officers & Council" subtitle="Elected leadership of the Davao Grand Council" />
 
       {/* Grand Chancellor — highlighted */}
       {head && (

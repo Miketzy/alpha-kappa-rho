@@ -1,10 +1,12 @@
-// Seed data for the Alpha Kappa Rho — Davao Ground Council admin dashboard.
+// Seed data for the Alpha Kappa Rho — Davao Grand Council admin dashboard.
 // Loaded into localStorage on first run; edits persist there. Reset via Settings.
 
 export const ORG = {
   name: "Alpha Kappa Rho",
-  council: "Davao Ground Council",
-  tagline: "Brotherhood • Service • Excellence",
+  org: "AKRHO International",
+  council: "Davao Grand Council",
+  tagline: "Honor • Integrity • Dignity",
+  charter: "Humanitarian Service Fraternity (1973) & Sorority (1975), Inc.",
   founded: "1973",
   location: "Davao City, Philippines",
 };

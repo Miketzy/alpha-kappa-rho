@@ -1,10 +1,11 @@
-# Alpha Kappa Rho — Davao Ground Council · Admin Dashboard
+# Alpha Kappa Rho — Davao Grand Council · Admin Dashboard
 
 A full-featured, dark-themed **admin dashboard** for the Alpha Kappa Rho (ΑΚΡ) Davao
-Ground Council fraternity. Manage members, events, finances, announcements, officers,
-and attendance from a single, modern control panel.
+Grand Council — AKRHO International Humanitarian Service Fraternity (1973) & Sorority
+(1975), Inc. Manage members, events, finances, and announcements from a single,
+modern control panel.
 
-> **Brotherhood • Service • Excellence**
+> **Honor • Integrity • Dignity**
 
 ---
 
@@ -66,7 +67,7 @@ npm run preview   # preview the production build
 Frontend/src/
 ├── components/
 │   ├── charts.jsx            # Recharts wrappers (validated dark palette)
-│   ├── Logo.jsx              # ΑΚΡ shield monogram
+│   ├── Logo.jsx              # Official crest (public/logo.png) + shield fallback
 │   ├── ProtectedRoute.jsx    # Auth guard
 │   ├── layout/               # Sidebar, Topbar, DashboardLayout
 │   └── ui/                   # Badge, StatCard, Modal, Avatar, PageHeader
@@ -84,6 +85,7 @@ Frontend/src/
 
 ## 🎨 Customization
 
+- **Logo** — drop the official crest at `Frontend/public/logo.png` (square PNG, transparent background). A gold shield placeholder shows until the file is added.
 - **Brand color** — edit the `akr` palette in [`Frontend/tailwind.config.js`](Frontend/tailwind.config.js).
 - **Org name / details** — edit `ORG` in [`Frontend/src/data/seed.js`](Frontend/src/data/seed.js).
 - **Sample data** — the same file seeds members, events, finances, and announcements.
@@ -98,4 +100,4 @@ real backend/API.
 
 ---
 
-<p align="center"><em>Mabuhay ang AKRHO! · Davao Ground Council</em></p>
+<p align="center"><em>Mabuhay ang AKRHO! · Davao Grand Council</em></p>

@@ -46,9 +46,12 @@ export default function Login() {
 
       <div className="relative z-10 w-full max-w-md animate-fade-in">
         <div className="mb-8 flex flex-col items-center text-center">
-          <Logo size={72} />
+          <Logo size={96} />
           <h1 className="mt-4 text-2xl font-bold text-white">{ORG.name}</h1>
-          <p className="text-sm text-akr-400">{ORG.council}</p>
+          <p className="text-sm font-medium text-akr-400">{ORG.council}</p>
+          <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-zinc-500">
+            {ORG.tagline}
+          </p>
           <p className="mt-1 text-xs uppercase tracking-widest text-zinc-600">
             Admin Dashboard
           </p>

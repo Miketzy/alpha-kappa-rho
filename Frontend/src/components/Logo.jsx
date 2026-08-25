@@ -1,5 +1,25 @@
-// Alpha Kappa Rho monogram — a gold shield with the Greek letters ΑΚΡ.
+import { useState } from "react";
+
+// Renders the official AKRHO — Davao Grand Council crest from /public/logo.png.
+// Falls back to a gold shield monogram if that image isn't present yet.
 export default function Logo({ size = 40, className = "" }) {
+  const [failed, setFailed] = useState(false);
+
+  if (!failed) {
+    return (
+      <img
+        src="/logo.png"
+        alt="AKRHO — Davao Grand Council"
+        width={size}
+        height={size}
+        onError={() => setFailed(true)}
+        className={`object-contain ${className}`}
+        style={{ width: size, height: size }}
+      />
+    );
+  }
+
+  // Fallback: gold shield monogram (shown only if /logo.png is missing).
   return (
     <svg
       width={size}
@@ -24,28 +44,10 @@ export default function Logo({ size = 40, className = "" }) {
         strokeWidth="2.5"
         strokeLinejoin="round"
       />
-      <text
-        x="24"
-        y="28"
-        textAnchor="middle"
-        fontFamily="Georgia, 'Times New Roman', serif"
-        fontSize="15"
-        fontWeight="700"
-        fill="url(#akrGold)"
-        letterSpacing="0.5"
-      >
+      <text x="24" y="28" textAnchor="middle" fontFamily="Georgia, serif" fontSize="15" fontWeight="700" fill="url(#akrGold)" letterSpacing="0.5">
         ΑΚΡ
       </text>
-      <text
-        x="24"
-        y="39"
-        textAnchor="middle"
-        fontFamily="system-ui, sans-serif"
-        fontSize="6"
-        fontWeight="600"
-        fill="#d4a017"
-        letterSpacing="1"
-      >
+      <text x="24" y="39" textAnchor="middle" fontFamily="system-ui, sans-serif" fontSize="6" fontWeight="600" fill="#d4a017" letterSpacing="1">
         DAVAO
       </text>
     </svg>
