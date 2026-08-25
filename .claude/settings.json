@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git commit -q -m 'Apply official AKRHO branding: Davao Grand Council + logo support *)",
+      "Bash(git push *)"
+    ]
+  }
+}
