@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate, useLocation, Navigate } from "react-router-dom";
+import { useNavigate, useLocation, Navigate, Link } from "react-router-dom";
 import { Lock, User, ShieldCheck, Eye, EyeOff } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import Logo from "../components/Logo";
@@ -119,6 +119,13 @@ export default function Login() {
             <ShieldCheck size={14} />
             Use demo credentials ({demo.username} / {demo.password})
           </button>
+
+          <p className="mt-4 border-t border-ink-700/70 pt-4 text-center text-sm text-zinc-400">
+            Want to become an admin?{" "}
+            <Link to="/register" className="font-semibold text-akr-400 transition hover:text-akr-300">
+              Register here
+            </Link>
+          </p>
         </div>
 
         <p className="mt-6 text-center text-xs text-zinc-600">

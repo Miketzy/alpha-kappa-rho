@@ -7,10 +7,12 @@ import {
   Wallet,
   Award,
   ClipboardCheck,
+  UserCheck,
   Settings,
   X,
 } from "lucide-react";
 import Logo from "../Logo";
+import { useAuth } from "../../context/AuthContext";
 import { ORG } from "../../data/seed";
 
 const nav = [
@@ -21,10 +23,12 @@ const nav = [
   { to: "/finances", label: "Finances", icon: Wallet },
   { to: "/officers", label: "Officers", icon: Award },
   { to: "/attendance", label: "Attendance", icon: ClipboardCheck },
+  { to: "/approvals", label: "Admin Requests", icon: UserCheck },
   { to: "/settings", label: "Settings", icon: Settings },
 ];
 
 export default function Sidebar({ open, onClose }) {
+  const { pendingCount } = useAuth();
   return (
     <>
       {/* Mobile overlay */}
@@ -79,6 +83,11 @@ export default function Sidebar({ open, onClose }) {
                     className={isActive ? "text-akr-400" : "text-zinc-500 group-hover:text-zinc-300"}
                   />
                   {label}
+                  {to === "/approvals" && pendingCount > 0 && (
+                    <span className="ml-auto grid h-5 min-w-[1.25rem] place-items-center rounded-full bg-akr-500 px-1.5 text-[11px] font-bold text-ink-950 tabular-nums">
+                      {pendingCount}
+                    </span>
+                  )}
                 </>
               )}
             </NavLink>

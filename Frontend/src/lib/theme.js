@@ -34,6 +34,8 @@ export const statusStyles = {
   active: "bg-emerald-500/15 text-emerald-300 ring-1 ring-inset ring-emerald-500/30",
   inactive: "bg-zinc-500/15 text-zinc-300 ring-1 ring-inset ring-zinc-500/30",
   pending: "bg-amber-500/15 text-amber-300 ring-1 ring-inset ring-amber-500/30",
+  approved: "bg-emerald-500/15 text-emerald-300 ring-1 ring-inset ring-emerald-500/30",
+  rejected: "bg-red-500/15 text-red-300 ring-1 ring-inset ring-red-500/30",
   alumni: "bg-sky-500/15 text-sky-300 ring-1 ring-inset ring-sky-500/30",
   suspended: "bg-red-500/15 text-red-300 ring-1 ring-inset ring-red-500/30",
   upcoming: "bg-akr-500/15 text-akr-300 ring-1 ring-inset ring-akr-500/30",
